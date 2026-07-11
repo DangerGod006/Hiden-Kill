@@ -1,0 +1,62 @@
+# ══════════════════════════════════════
+#   HIDEN_AND_KILL Configuration
+#   Author: D4NGER
+# ══════════════════════════════════════
+
+# Default hide timer in seconds (5 minutes = 300)
+default-timer: 300
+
+# Lobby location (set via /hk setlobby)
+lobby:
+  world: "world"
+  x: 0.0
+  y: 100.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+
+# Sound settings
+sounds:
+  countdown-tick: "BLOCK_NOTE_BLOCK_PLING"
+  game-start: "ENTITY_ENDER_DRAGON_GROWL"
+  kill: "ENTITY_WITHER_SPAWN"
+  timer-end: "ENTITY_WITHER_DEATH"
+  seeker-released: "ENTITY_ENDER_DRAGON_GROWL"
+
+# Messages (MiniMessage format)
+messages:
+  prefix: "<b><gradient:#1CFFDA:#00FFD6>HIDEN_AND_KILL</gradient></b>"
+  game-start: "<b><gradient:#00FF11:#1CFF22>ɢᴀᴍᴇ ʜᴀs sᴛᴀʀᴛᴇᴅ! ʜɪᴅᴇ ɴᴏᴡ!</gradient></b>"
+  seeker-released: "<b><gradient:#FF0000:#FF4444>sᴇᴇᴋᴇʀs ʜᴀᴠᴇ ʙᴇᴇɴ ʀᴇʟᴇᴀsᴇᴅ! ʀᴜɴ!</gradient></b>"
+  player-eliminated: "<b><gradient:#FF0000:#FF0000>✖</gradient></b> <b><gradient:#FF4444:#FF6666>{player}</gradient></b> <gradient:#AAAAAA:#CCCCCC>ᴡᴀs ᴇʟɪᴍɪɴᴀᴛᴇᴅ</gradient>"
+  hiders-win: "<b><gradient:#00FF11:#1CFF22>ʜɪᴅᴇʀs ᴡɪɴ! sᴏᴍᴇ sᴜʀᴠɪᴠᴇᴅ!</gradient></b>"
+  seekers-win: "<b><gradient:#FF0000:#FF4444>sᴇᴇᴋᴇʀs ᴡɪɴ! ᴀʟʟ ʜɪᴅᴇʀs ᴇʟɪᴍɪɴᴀᴛᴇᴅ!</gradient></b>"
+  game-reset: "<b><gradient:#D3FF1C:#E3FF00>ɢᴀᴍᴇ ʜᴀs ʙᴇᴇɴ ʀᴇsᴇᴛ!</gradient></b>"
+  lobby-set: "<b><gradient:#00FFFF:#5DF2FF>sᴇᴇᴋᴇʀ ʟᴏʙʙʏ ʟᴏᴄᴀᴛɪᴏɴ sᴇᴛ!</gradient></b>"
+  timer-set: "<b><gradient:#D3FF1C:#E3FF00>ᴛɪᴍᴇʀ sᴇᴛ ᴛᴏ {time}!</gradient></b>"
+  no-permission: "<b><gradient:#FF0000:#FF0000>ʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪssɪᴏɴ!</gradient></b>"
+  not-enough-players: "<b><gradient:#FF0000:#FF4444>ɴᴏᴛ ᴇɴᴏᴜɢʜ ᴘʟᴀʏᴇʀs ᴏʀ ɴᴏ sᴇᴇᴋᴇʀs sᴇᴛ!</gradient></b>"
+  already-running: "<b><gradient:#FF0000:#FF4444>ɢᴀᴍᴇ ɪs ᴀʟʀᴇᴀᴅʏ ʀᴜɴɴɪɴɢ!</gradient></b>"
+  seeker-added: "<b><gradient:#00FFFF:#5DF2FF>{player} ɪs ɴᴏᴡ ᴀ sᴇᴇᴋᴇʀ!</gradient></b>"
+  nametag-toggled: "<b><gradient:#D3FF1C:#E3FF00>ɴᴀᴍᴇᴛᴀɢ ʜɪᴅɪɴɢ: {state}</gradient></b>"
+
+# BossBar settings
+bossbar:
+  color: "GREEN"
+  style: "SOLID"
+
+# Scoreboard
+scoreboard:
+  enabled: true
+  title: "<b><gradient:#1CFFDA:#00FFD6>HIDEN_AND_KILL</gradient></b>"
+  update-interval: 2
+
+# Nametag settings
+nametag:
+  default-hide: true
+  hide-on-start: true
+
+# Firework settings
+firework:
+  stack-size: 64
+  types-count: 5

@@ -1,0 +1,28 @@
+name: HIDEN_AND_KILL
+version: '2.0'
+main: com.d4nger.lavarise.HIDEN_AND_KILL
+api-version: '1.21'
+author: DANGERxDEv
+description: Ultimate Hide and Seek with Kill system - Enhanced Edition
+softdepend:
+  - PlaceholderAPI
+  - TAB
+
+commands:
+  hk:
+    description: Main HIDEN_AND_KILL command
+    usage: /hk <start|reset|setlobby|setpos|removepos|listpos|clearpos|timer|timerover|hidenametag|build>
+    permission: hk.admin
+  seeker:
+    description: Manage seekers
+    usage: /seeker <add|remove> <player>
+    permission: hk.admin
+  playername:
+    description: Hide player nametag
+    usage: /playername <hidden|global|default> <on|off|toggle>
+    permission: hk.admin
+
+permissions:
+  hk.admin:
+    description: Access to all HIDEN_AND_KILL commands
+    default: op
